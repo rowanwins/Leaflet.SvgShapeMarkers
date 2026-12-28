@@ -7,7 +7,7 @@ L.ShapeMarker = L.CircleMarker.extend({
 	},
 
 	setRadius: function (radius) {
-		this.options.radius = radius;
+		this.options.radius = this._radius = radius;
 		return this.redraw();
 	},
 
